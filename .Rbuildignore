@@ -1,0 +1,11 @@
+^data-raw$
+^LICENSE\.md$
+^README\.ko\.md$
+^\.git
+^_config\.yml$
+^_layouts$
+^manual$
+^downloads$
+^.*\.Rcheck$
+^.*\.Rproj$
+^\.Rproj\.user$

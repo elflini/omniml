@@ -1,0 +1,19 @@
+theme: jekyll-theme-cayman
+title: omniml
+description: Machine Learning Methods and Model Evaluation in Base R
+show_downloads: true
+
+# Files behind the two download buttons (used in _layouts/default.html).
+# Change both names when a new version is placed in downloads/.
+download_zip: /downloads/omniml_1.0.0.zip
+download_tar: /downloads/omniml_1.0.0.tar.gz
+
+# Trailing slashes matter: a bare "R" would also exclude README.md.
+exclude:
+  - R/
+  - data-raw/
+  - inst/
+  - tests/
+  - man/*.Rd
+  - DESCRIPTION
+  - NAMESPACE

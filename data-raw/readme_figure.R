@@ -1,0 +1,11 @@
+# Draws man/figures/README-overview.png. Run from the package root: Rscript data-raw/readme_figure.R
+library(omniml)
+png("man/figures/README-overview.png", 1300, 960, res = 130)
+par(mfrow = c(2, 2), mar = c(4.2, 4.2, 2.6, 1), cex.main = 1)
+d <- sim_patients(1000, seed = 1); s <- split_data(d, c(train = 0.6, test = 0.4), "event5y", seed = 1)
+p <- predict(logreg(event5y ~ ., s$train), s$test)
+plot(calibration(s$test$event5y, p)); title("Calibration of a logistic model")
+m <- sim_moons(200, seed = 1); plot(svm(y ~ ., m, kernel = "rbf", cost = 5), m); title("Support vector machine")
+plot(silhouette_values(scale(iris[1:4]), k_means(scale(iris[1:4]), 3, seed = 1)$cluster)); title("Silhouette of three clusters")
+plot(bn_clinic()$dag); title("Bayesian network")
+invisible(dev.off())

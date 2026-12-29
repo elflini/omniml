@@ -1,0 +1,42 @@
+Package: omniml
+Title: Machine Learning Methods and Model Evaluation in Base R
+Version: 1.0.0
+Authors@R: person("Jin Hyun", "Nam", role = c("aut", "cre"),
+    email = "maintainer@example.com")
+Description: Companion package to a set of machine learning lecture notes.
+    Covers linear, logistic, multinomial and ordinal regression, elastic net,
+    discriminant analysis, class imbalance, decision trees, neural networks with
+    automatic differentiation, support vector machines and kernel methods, naive
+    Bayes classifiers, Bayesian networks and the EM algorithm, random forests,
+    boosting, stacking and other ensembles, cluster analysis (prototype,
+    density-based and hierarchical methods, dissimilarities, validation),
+    dimension reduction (principal components and variants, partial least squares,
+    multidimensional scaling, manifold learning, neighbour embeddings), metric
+    learning, feature selection (subsets, filters, wrappers, penalties, error control),
+    sparse coding and compressed sensing, statistical learning theory (risk bounds,
+    VC dimension, Rademacher complexity, stability), semi-supervised learning
+    (pseudo-labels, transductive support vector machines, graphs, consistency,
+    constrained clustering), probabilistic graphical models (hidden Markov models,
+    factor graphs, Markov and conditional random fields, approximate inference, topic
+    models), rule learning (sequential covering, decision lists, first-order rules and
+    inductive logic programming), reinforcement learning (Markov decision
+    processes, bandits, temporal-difference learning, deep value and policy methods,
+    off-policy evaluation, imitation learning), explanation of predictions (Shapley
+    values, accumulated local effects, counterfactuals), conformal prediction, fairness
+    and monitoring, and model evaluation and selection: data
+    splitting and resampling, leakage-safe pipelines, performance measures for
+    regression, classification, probability, ranking and survival predictions,
+    calibration, decision curves, hyperparameter tuning, nested
+    cross-validation, paired model comparison and bias-variance simulation.
+    All methods are implemented with base R only.
+License: GPL-3
+URL: https://elflini.github.io/omniml/, https://github.com/elflini/omniml
+BugReports: https://github.com/elflini/omniml/issues
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: graphics, grDevices, stats, utils
+Suggests: testthat (>= 3.0.0), e1071, pROC, glmnet, survival, boot,
+    class, MASS, nnet, rpart, splines, sandwich, car, brglm2, cluster
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
